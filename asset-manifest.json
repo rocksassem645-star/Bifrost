@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0eec9881.css",
+    "main.js": "/static/js/main.f910954e.js",
+    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/Background2.jpg": "/static/media/Background2.e42960996db4a93395ac.jpg",
+    "static/media/formbg.jpg": "/static/media/formbg.126caf7441273fd238cf.jpg",
+    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/index.html",
+    "main.0eec9881.css.map": "/static/css/main.0eec9881.css.map",
+    "main.f910954e.js.map": "/static/js/main.f910954e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0eec9881.css",
+    "static/js/main.f910954e.js"
+  ]
+}
