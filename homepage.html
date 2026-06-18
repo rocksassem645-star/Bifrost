@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A sample project using Bootstrap, MDB, and WOW.js animations."
+    />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+    <!-- wow css  -->
+    <link rel="stylesheet" href="CSS/wow.min.css" />
+    <!-- animate css  -->
+    <link rel="stylesheet" href="CSS/animate.min.css" />
+    <!-- fontawesome css  -->
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <!-- bootstrap css  -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <!--
+     <link rel="stylesheet" href="CSS/mdb.min.css">
+     -->
+    <!-- bootstrap icons -->
+    <link rel="stylesheet" href="CSS/bootstrap-icons.css" />
+    <!-- style css  -->
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <!-- start navbar home section  -->
+    <div class="container fixed-top">
+      <div class="row">
+        <div class="col-md-12">
+         <nav class="navbar navbar-expand-lg navbar-dark luxury-navbar fixed-top">
+  <div class="container">
+    <!-- Logo - Centered on mobile -->
+    <a class="navbar-brand logo-center d-flex align-items-center" href="#">
+      <img src="img/Logo.ico" width="36" height="36" class="navbar-logo me-3 rounded-4 shadow-sm" alt="Bifrost">
+      <span class="brand-glow">BIFROST</span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler gold-toggler p-2 shadow-sm" type="button"
+      data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navigation Menu -->
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link premium-link" href="homepage.html">
+            <i class="fas fa-home me-2"></i>Home
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link premium-link" href="community.html">
+            <i class="fas fa-users me-2"></i>Community
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link premium-link" href="aboutus.html">
+            <i class="fas fa-info-circle me-2"></i>About
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link premium-link cta-gold" href="register.html">
+            <i class="fas fa-rocket me-2"></i>Join Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+        </div>
+      </div>
+    </div>
+    <!-- end navbar home section  -->
+
+    <!-- start header home section  -->
+    <div class="container-fluid write my-5 py-5">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="card bg-dark text-white">
+            <img src="img/Background.jpg" class="card-img" alt="..." />
+            <div
+              class="card-img-overlay d-flex flex-column justify-content-center p-4"
+            >
+              <h5
+                class="card-title wow animate__animated animate__zoomIn text-center"
+                data-wow-delay="0.3s"
+              >
+                Welcome to Bifrost
+              </h5>
+              <p
+                class="card-text main text-center wow animate__animated animate__fadeInUp"
+                data-wow-delay="0.6s"
+              >
+                Bridge between you and the Elite
+              </p>
+              <div
+                class="text-center wow animate__animated animate__pulse"
+                data-wow-delay="0.9s"
+              >
+                <a href="#moreworks" class="cta-btn scroll-arrow">
+                  Discover More <i class="fa-solid fa-arrow-down ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end header home section  -->
+
+    <!-- start main home section  -->
+  <div class="container my-5 py-5" id="moreworks"> 
+  <div class="row g-4">
+    <div class="col-lg-3 col-md-6">
+      <div class="luxury-card h-100">
+        <div class="card-image-wrapper">
+          <img
+            src="img/luxury1.jpg"
+            class="card-img-top"
+            alt="Luxury Connection"
+          />
+          <div class="image-overlay"></div>
+        </div>
+        <div class="card-body">
+          <p class="card-text">
+            Our goal is to sustain your connections and secure your future deals.
+          </p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6">
+      <div class="luxury-card h-100">
+        <div class="card-image-wrapper">
+          <img
+            src="img/luxury2.jpg"
+            class="card-img-top"
+            alt="Legacy Ambitions"
+          />
+          <div class="image-overlay"></div>
+        </div>
+        <div class="card-body">
+          <p class="card-text">
+            Meet people sharing the same interests and ambitions for legacies.
+          </p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6">
+      <div class="luxury-card h-100">
+        <div class="card-image-wrapper">
+          <img
+            src="img/luxurywork.jpg"
+            class="card-img-top"
+            alt="Reliable Service"
+          />
+          <div class="image-overlay"></div>
+        </div>
+        <div class="card-body">
+          <p class="card-text">
+            We provide integrity, reliability, and availability 24/7.
+          </p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6">
+      <div class="luxury-card h-100">
+        <div class="card-image-wrapper">
+          <img
+            src="img/luxury3.jpg"
+            class="card-img-top"
+            alt="Future Investment"
+          />
+          <div class="image-overlay"></div>
+        </div>
+        <div class="card-body">
+          <p class="card-text">
+            You're not paying for a link—it's an investment in the bridge to a safe future.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- end main home section  -->
+
+  <!-- Premium Gold/Black Footer -->
+<footer class="luxury-footer">
+  <div class="container">
+    <!-- Social Media Section -->
+    <div class="row justify-content-center py-5">
+      <div class="col-lg-6 col-md-8 text-center">
+        <h3 class="footer-title mb-4 wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+          Connect With Us
+        </h3>
+        <p class="footer-subtitle mb-5 wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+          Join the elite community on social platforms
+        </p>
+        
+        <!-- Gold Social Icons -->
+        <div class="social-gold-container mb-5 wow animate__animated animate__fadeInUp" data-wow-delay="0.6s">
+          <a href="https://www.facebook.com/" class="social-gold facebook" title="Facebook" data-mdb-ripple-init>
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.google.com/" class="social-gold google" title="Google" data-mdb-ripple-init>
+            <i class="fab fa-google"></i>
+          </a>
+          <a href="https://www.instagram.com/" class="social-gold instagram" title="Instagram" data-mdb-ripple-init>
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/" class="social-gold whatsapp" title="WhatsApp" data-mdb-ripple-init>
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright Section -->
+    <div class="footer-copyright">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="copyright-text mb-0">
+            © 2026 <span class="brand-gold">BIFROST.com</span> - All Rights Reserved
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="footer-links mb-0">
+            <a href="privacy.html" class="link-gold">Privacy</a> • 
+            <a href="terms.html" class="link-gold">Terms</a> • 
+            <a href="contact.html" class="link-gold">Contact</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- wow js -->
+    <script src="JS/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+    <!-- fontawesome js  -->
+    <script src="JS/all.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <!-- mdbootstrap js 
+     <script src="JS/mdb.min.js"></script>
+      -->
+    <!-- main js  -->
+    <script src="JS/main.js"></script>
+  </body>
+</html>
